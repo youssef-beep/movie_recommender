@@ -1,0 +1,25 @@
+# Data files
+ml-latest-small.zip
+data/
+results_recommender/
+
+# Jupyter Notebook
+recommender_notebook.ipynb
+.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.nox/
+.eggs/
+dist/
+build/
+*.egg-info/
